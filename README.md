@@ -23,3 +23,15 @@ El usuario puede consultar las estaciones disponibles y solicitar la búsqueda d
 2. Abrir una terminal en la carpeta del proyecto.
 3. Ejecutar el siguiente comando:
 
+
+4. El sistema solicitará las estaciones de inicio y destino. Estas deben coincidir con las disponibles en la base de conocimiento.
+
+## Funcionamiento general
+El programa:
+- Carga una base de conocimiento de estaciones y rutas.
+- Solicita al usuario ingresar el punto de partida y el punto de llegada.
+- Ejecuta un algoritmo de búsqueda para identificar la ruta con menor costo.
+- Muestra la secuencia de estaciones que forman el recorrido óptimo.
+
+Este repositorio contiene únicamente el código fuente y la documentación técnica. El informe académico, las evidencias y el video correspondiente a la actividad están incluidos aparte en el documento PDF solicitado para la entrega.
+
