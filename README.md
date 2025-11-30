@@ -14,6 +14,7 @@ El usuario puede consultar las estaciones disponibles y solicitar la búsqueda d
 ## Archivos incluidos
 - `route_finder.py` – Archivo principal del sistema inteligente. Contiene la base de conocimiento, la lógica de búsqueda y la interfaz por consola.
 - `README.md` – Documento explicativo del funcionamiento del software.
+- - `imagen funcionamiento` –imagen funcionamiento
 
 ## Requisitos
 - Python 3.10 o superior
@@ -34,4 +35,5 @@ El programa:
 - Muestra la secuencia de estaciones que forman el recorrido óptimo.
 
 Este repositorio contiene únicamente el código fuente y la documentación técnica. El informe académico, las evidencias y el video correspondiente a la actividad están incluidos aparte en el documento PDF solicitado para la entrega.
+
 
